@@ -1,0 +1,21 @@
+# R project files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Folders
+Data/
+Notes/
+Drafts/
+Submissions/
+Maps/
+Literature/
+Images/
+renv/
+
+
+# Specific files
+municipal_main.Rdata
+summary_outcomes.tex
+summary_treatment.tex

@@ -1,3 +1,3 @@
-# Productivity and deforestation in Brazil’s beef sector: The response to the Chinese demand shock
+# A China Shock in Cattle Markets: Evidence from Brazil
 
-Code for reproducing results in the paper "Productivity and deforestation in Brazil’s beef sector: The response to the Chinese demand shock" by Flávia Castro Motta, Marin Skidmore, Holly Gibbs.
+Code for reproducing results in the paper "A China Shock in Cattle Markets: Evidence from Brazil" by Flávia Castro Motta, Marin Skidmore, Holly Gibbs.
